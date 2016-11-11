@@ -3,3 +3,6 @@
 JDPlayerController
       
 JDPlayerMenuView
+
+JDShopDynamicCell
+JDShopDynamicPromotionIcon
